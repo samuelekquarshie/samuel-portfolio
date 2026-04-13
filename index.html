@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samuel Edem Kwesi Quarshie | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-logo">SEKQ</div>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">SEKQ</div>
+    <ul>
+      <li><a href="#summary">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="nav-overlay" onclick="toggleNav()"></div>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="greeting">Hello, I'm</p>
+      <h1>Samuel Edem<br/>Kwesi Quarshie</h1>
+      <div class="typewriter-wrap">
+        <span id="typewriter"></span><span class="cursor">|</span>
+      </div>
+      <div class="available-badge">🟢 Available for work</div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Let's Connect</a>
+      </div>
+    </div>
+    <div class="scroll-hint">scroll</div>
+  </section>
+
+  <!-- PROFILE SUMMARY -->
+  <section id="summary" class="section alt">
+    <p class="section-label fade-up">PROFILE SUMMARY</p>
+    <h2 class="fade-up">Profile <span class="highlight">Summary</span></h2>
+    <div class="summary-block fade-up">
+      <div class="summary-name-row">
+        <img src="my-pictures/GOIVENT.jpeg" alt="Samuel Edem Kwesi Quarshie" class="profile-pic" />
+        <div>
+          <h3>Samuel Edem Kwesi Quarshie</h3>
+          <span style="color: var(--accent3); font-size:0.85rem;">Digital Designer · IT Student · ALX AICE Learner</span>
+        </div>
+      </div>
+      <div class="summary-body">
+        <p>Creative and detail-oriented Graphic and Video Designer with over 3 years of experience creating visual content using tools like Canva, CapCut, Snapseed, and PixelLab. Adept at producing engaging posters, flyers, motion graphics, and short videos for social media, church events, and small businesses.</p>
+        <p>A team player with a passion for storytelling and visual communication, currently pursuing a BSc. in Information Technology at GCTU and enrolled in the ALX AICE Program, deepening expertise in artificial intelligence and professional development.</p>
+        <p>Driven by leadership and teamwork, with a strong aspiration to develop creative solutions that inspire, empower, and create meaningful impact across Africa and the world at large.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <p class="section-label fade-up">SKILLS &amp; TOOLS</p>
+    <div class="section-header-row">
+      <h2 class="fade-up">Skills & <span class="highlight">Tools</span></h2>
+      <button class="view-all" onclick="toggleSkills(this)">View All ↓</button>
+    </div>
+    <div class="skills-split">
+      <div>
+        <h3 class="skills-sub fade-up">Design &amp; Creative</h3>
+        <div class="skill-bars">
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Graphic Design (Canva)</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Photo Editing (Snapseed)</span><span>60%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="60"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Video Editing (CapCut, VN)</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Presentations</span><span>70%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="skills-sub fade-up">Technology &amp; Tools</h3>
+        <div class="skill-bars">
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>AI Tools</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Full Stack App Dev with AI</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Basic HTML &amp; CSS</span><span>60%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="60"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Microsoft Office</span><span>70%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Netlify</span><span>100%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="100"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>GitHub</span><span>60%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="60"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Computer Diagnostics &amp; Error Fix</span><span>50%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="50"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Communication Tech</span><span>70%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="skills-sub fade-up">Soft Skills</h3>
+        <div class="skill-bars">
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Leadership</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Communication Skills</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Teamwork &amp; Collaboration</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Online Research</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Time Management</span><span>75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div></div>
+          <div class="skill-bar-item fade-up"><div class="skill-bar-label"><span>Creative Thinking</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="certificates" class="section alt">
+    <p class="section-label fade-up">CERTIFICATES &amp; AWARDS</p>
+    <h2 class="fade-up">Certificates & <span class="highlight">Awards</span></h2>
+    <div class="cert-grid">
+      <div class="cert-card fade-up" onclick="openLightbox('lyf-2025/lyfaaaa.jpeg', 'Lyf Arena Festival 2025 — Certificate')">
+        <img src="lyf-2025/lyfaaaa.jpeg" alt="Lyf Arena Certificate" />
+        <div class="cert-info">
+          <h4>Lyf Arena Festival 2025</h4>
+          <span>Certificate of Participation</span>
+        </div>
+      </div>
+      <div class="cert-card fade-up" onclick="openLightbox('SUCCES AFRICA SUMMIT.jpeg', 'Success Africa Summit — Certificate')">
+        <img src="SUCCES AFRICA SUMMIT.jpeg" alt="Success Africa Summit Certificate" />
+        <div class="cert-info">
+          <h4>Success Africa Summit</h4>
+          <span>Certificate of Participation</span>
+        </div>
+      </div>
+      <div class="cert-card fade-up" onclick="openLightbox('su cert.jpeg', 'Scripture Union Ghana — Certificate of Honour')">
+        <img src="su cert.jpeg" alt="Scripture Union Certificate" />
+        <div class="cert-info">
+          <h4>Scripture Union Ghana</h4>
+          <span>Certificate of Honour — Organizer, 2022</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section id="experience" class="section alt">
+    <p class="section-label fade-up">WORK EXPERIENCE</p>
+    <h2 class="fade-up">Work <span class="highlight">Experience</span></h2>
+    <div class="timeline">
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2022 — Present</span>
+          <h3>Freelance Graphic & Video Designer</h3>
+          <p class="timeline-place">SEQ Graphics Hive · Self-employed</p>
+          <p>Designed promotional materials (flyers, posters, videos) for church events, school projects, and small businesses. Edited social media content for Instagram, WhatsApp, and TikTok. Created customized birthday, announcement, and campaign visuals. Collaborated with clients remotely for quick turnarounds.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Ongoing</span>
+          <h3>Media & Design Volunteer</h3>
+          <p class="timeline-place">Church & Community</p>
+          <p>Created flyers for church programs and youth events. Recorded and edited videos at Lyf Arena Festival 2024. Designed banners for Sunday services and outreach programs. Created visual content to engage youth members.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI TOOLKIT -->
+  <section id="tools" class="section alt">
+    <p class="section-label fade-up">ALX AICE PROGRAM</p>
+    <h2 class="fade-up">AI <span class="highlight">Toolkit</span></h2>
+    <p class="gallery-sub fade-up">Tools and technologies I've worked with through the ALX AICE Program.</p>
+
+    <div class="toolkit-grid">
+      <div class="toolkit-group fade-up">
+        <h4>Design &amp; Image Generation <span class="tool-count">4 tools</span></h4>
+        <div class="tool-tags">
+          <span>Midjourney</span><span>Adobe Firefly</span><span>DALL·E 2</span><span>Leonardo.ai</span>
+        </div>
+      </div>
+      <div class="toolkit-group fade-up">
+        <h4>General AI Assistants <span class="tool-count">6 tools</span></h4>
+        <div class="tool-tags">
+          <span>ChatGPT</span><span>Claude AI</span><span>Perplexity AI</span><span>Google Gemini</span><span>Meta AI</span><span>DeepSeek</span>
+        </div>
+      </div>
+      <div class="toolkit-group fade-up">
+        <h4>Brainstorming &amp; Collaboration <span class="tool-count">2 tools</span></h4>
+        <div class="tool-tags">
+          <span>Miro</span><span>Miro Assist</span>
+        </div>
+      </div>
+      <div class="toolkit-group fade-up">
+        <h4>Audio &amp; Voice AI <span class="tool-count">1 tool</span></h4>
+        <div class="tool-tags">
+          <span>ElevenLabs</span>
+        </div>
+      </div>
+      <div class="toolkit-group fade-up">
+        <h4>UI/UX Design Tools <span class="tool-count">1 tool</span></h4>
+        <div class="tool-tags">
+          <span>Uizard</span>
+        </div>
+      </div>
+      <div class="toolkit-group fade-up">
+        <h4>AI Development Frameworks <span class="tool-count">3 tools</span></h4>
+        <div class="tool-tags">
+          <span>TensorFlow</span><span>PyTorch</span><span>Keras</span>
+        </div>
+      </div>
+      <div class="toolkit-group fade-up">
+        <h4>AI Language Models <span class="tool-count">1 tool</span></h4>
+        <div class="tool-tags">
+          <span>LLaMA</span>
+        </div>
+      </div>
+      <div class="toolkit-group fade-up">
+        <h4>AI Concepts &amp; History <span class="tool-count">2 tools</span></h4>
+        <div class="tool-tags">
+          <span>Deep Learning</span><span>Deep Blue</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <p class="section-label fade-up">EDUCATION &amp; TRAINING</p>
+    <h2 class="fade-up">Education & <span class="highlight">Training</span></h2>
+    <div class="timeline">
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Jan 2024 — Present</span>
+          <h3>BSc Information Technology</h3>
+          <p class="timeline-place">Ghana Communication Technology University (GCTU) · Accra, Ghana</p>
+          <p>Studying core IT concepts including networking, software development, digital media, and communication technologies.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Mar 9, 2026 — May 5, 2026</span>
+          <h3>AICE Program</h3>
+          <p class="timeline-place">ALX Africa · Online</p>
+          <p>An intensive AI and career empowerment program focused on leveraging emerging technologies, leadership, and professional development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGAGEMENTS -->
+  <section id="engagements" class="section alt">
+    <p class="section-label fade-up">COMMUNITY INVOLVEMENT</p>
+    <div class="section-header-row">
+      <h2 class="fade-up">Conferences, Summits & <span class="highlight">Volunteer Engagements</span></h2>
+    </div>
+
+    <div class="engage-year fade-up">
+      <h3 class="engage-year-label">2024</h3>
+      <div class="engage-grid">
+        <div class="engage-card"><span class="engage-role volunteer">Volunteer</span><p>ICT4D Conference</p>
+          <img src="ICT4D/WhatsApp Image 2026-04-12 at 10.00.18 PM.jpeg" alt="ICT4D Conference" class="engage-cover" onclick="openCover(this.src, this.alt, 'ict4d')" />
+          <div class="engage-gallery" id="ict4d">
+            <img src="ICT4D/WhatsApp Image 2026-04-12 at 10.00.18 PM (1).jpeg" alt="ICT4D" onclick="openLightbox('ICT4D/WhatsApp Image 2026-04-12 at 10.00.18 PM (1).jpeg', 'ICT4D Conference')" />
+            <img src="ICT4D/WhatsApp Image 2026-04-12 at 10.00.19 PM.jpeg" alt="ICT4D" onclick="openLightbox('ICT4D/WhatsApp Image 2026-04-12 at 10.00.19 PM.jpeg', 'ICT4D Conference')" />
+            <img src="ICT4D/WhatsApp Image 2026-04-12 at 10.00.20 PM.jpeg" alt="ICT4D" onclick="openLightbox('ICT4D/WhatsApp Image 2026-04-12 at 10.00.20 PM.jpeg', 'ICT4D Conference')" />
+            <img src="ICT4D/WhatsApp Image 2026-04-12 at 10.00.21 PM.jpeg" alt="ICT4D" onclick="openLightbox('ICT4D/WhatsApp Image 2026-04-12 at 10.00.21 PM.jpeg', 'ICT4D Conference')" />
+            <img src="ICT4D/WhatsApp Image 2026-04-12 at 10.00.21 PM (1).jpeg" alt="ICT4D" onclick="openLightbox('ICT4D/WhatsApp Image 2026-04-12 at 10.00.21 PM (1).jpeg', 'ICT4D Conference')" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('ict4d', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role volunteer">Volunteer</span><p>Ghana Digital and Innovation Week</p>
+          <img src="ghana-digital/1.jpeg" alt="Ghana Digital Innovation Week" class="engage-cover" onclick="openCover(this.src, this.alt, 'gdiw')" />
+          <div class="engage-gallery" id="gdiw">
+            <img src="ghana-digital/WhatsApp Image 2026-04-12 at 10.04.35 PM.jpeg" alt="Ghana Digital Innovation" onclick="openLightbox('ghana-digital/WhatsApp Image 2026-04-12 at 10.04.35 PM.jpeg', 'Ghana Digital and Innovation Week')" />
+            <img src="ghana-digital/WhatsApp Image 2026-04-12 at 10.04.36 PM.jpeg" alt="Ghana Digital Innovation" onclick="openLightbox('ghana-digital/WhatsApp Image 2026-04-12 at 10.04.36 PM.jpeg', 'Ghana Digital and Innovation Week')" />
+            <img src="ghana-digital/WhatsApp Image 2026-04-12 at 10.04.37 PM.jpeg" alt="Ghana Digital Innovation" onclick="openLightbox('ghana-digital/WhatsApp Image 2026-04-12 at 10.04.37 PM.jpeg', 'Ghana Digital and Innovation Week')" />
+            <img src="ghana-digital/WhatsApp Image 2026-04-12 at 10.04.37 PM (2).jpeg" alt="Ghana Digital Innovation" onclick="openLightbox('ghana-digital/WhatsApp Image 2026-04-12 at 10.04.37 PM (2).jpeg', 'Ghana Digital and Innovation Week')" />
+            <img src="ghana-digital/WhatsApp Image 2026-04-12 at 10.04.37 PM (3).jpeg" alt="Ghana Digital Innovation" onclick="openLightbox('ghana-digital/WhatsApp Image 2026-04-12 at 10.04.37 PM (3).jpeg', 'Ghana Digital and Innovation Week')" />
+            <img src="ghana-digital/WhatsApp Image 2026-04-12 at 10.04.38 PM.jpeg" alt="Ghana Digital Innovation" onclick="openGalleryImg(this)" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('gdiw', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role volunteer">Volunteer</span><p>West African Energy Summit</p>
+          <img src="west-african/1.jpeg" alt="West African Energy Summit" class="engage-cover" style="object-position: top center;" onclick="openCover(this.src, this.alt, 'waes')" />
+          <div class="engage-gallery" id="waes">
+            <img src="west-african/WhatsApp Image 2026-04-12 at 10.10.24 PM.jpeg" alt="West African Energy Summit" onclick="openLightbox('west-african/WhatsApp Image 2026-04-12 at 10.10.24 PM.jpeg', 'West African Energy Summit')" />
+            <img src="west-african/WhatsApp Image 2026-04-12 at 10.10.24 PM (1).jpeg" alt="West African Energy Summit" onclick="openLightbox('west-african/WhatsApp Image 2026-04-12 at 10.10.24 PM (1).jpeg', 'West African Energy Summit')" />
+            <img src="west-african/WhatsApp Image 2026-04-12 at 10.10.25 PM.jpeg" alt="West African Energy Summit" onclick="openLightbox('west-african/WhatsApp Image 2026-04-12 at 10.10.25 PM.jpeg', 'West African Energy Summit')" />
+            <img src="west-african/WhatsApp Image 2026-04-12 at 10.10.25 PM (1).jpeg" alt="West African Energy Summit" onclick="openLightbox('west-african/WhatsApp Image 2026-04-12 at 10.10.25 PM (1).jpeg', 'West African Energy Summit')" />
+            <img src="west-african/WhatsApp Image 2026-04-12 at 10.10.25 PM (2).jpeg" alt="West African Energy Summit" onclick="openLightbox('west-african/WhatsApp Image 2026-04-12 at 10.10.25 PM (2).jpeg', 'West African Energy Summit')" />
+            <img src="west-african/WhatsApp Image 2026-04-12 at 10.10.25 PM (3).jpeg" alt="West African Energy Summit" onclick="openLightbox('west-african/WhatsApp Image 2026-04-12 at 10.10.25 PM (3).jpeg', 'West African Energy Summit')" />
+            <img src="west-african/WhatsApp Image 2026-04-12 at 10.10.26 PM.jpeg" alt="West African Energy Summit" onclick="openLightbox('west-african/WhatsApp Image 2026-04-12 at 10.10.26 PM.jpeg', 'West African Energy Summit')" />
+            <img src="west-african/WhatsApp Image 2026-04-12 at 10.10.26 PM (1).jpeg" alt="West African Energy Summit" onclick="openLightbox('west-african/WhatsApp Image 2026-04-12 at 10.10.26 PM (1).jpeg', 'West African Energy Summit')" />
+            <img src="west-african/WhatsApp Image 2026-04-12 at 10.10.26 PM (3).jpeg" alt="West African Energy Summit" onclick="openLightbox('west-african/WhatsApp Image 2026-04-12 at 10.10.26 PM (3).jpeg', 'West African Energy Summit')" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('waes', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role volunteer">Volunteer</span><p>3i Africa Summit</p>
+          <img src="3i-africa/1.jpeg" alt="3i Africa Summit" class="engage-cover" onclick="openCover(this.src, this.alt, '3iafrica')" />
+          <div class="engage-gallery" id="3iafrica">
+            <img src="3i-africa/0.jpeg" alt="3i Africa Summit" onclick="openLightbox('3i-africa/0.jpeg', '3i Africa Summit')" />
+            <img src="3i-africa/WhatsApp Image 2026-04-12 at 10.22.21 PM.jpeg" alt="3i Africa Summit" onclick="openLightbox('3i-africa/WhatsApp Image 2026-04-12 at 10.22.21 PM.jpeg', '3i Africa Summit')" />
+            <img src="3i-africa/WhatsApp Image 2026-04-12 at 10.22.22 PM.jpeg" alt="3i Africa Summit" onclick="openLightbox('3i-africa/WhatsApp Image 2026-04-12 at 10.22.22 PM.jpeg', '3i Africa Summit')" />
+            <img src="3i-africa/WhatsApp Image 2026-04-12 at 10.22.23 PM (1).jpeg" alt="3i Africa Summit" onclick="openLightbox('3i-africa/WhatsApp Image 2026-04-12 at 10.22.23 PM (1).jpeg', '3i Africa Summit')" />
+            <img src="3i-africa/WhatsApp Image 2026-04-12 at 10.22.24 PM (1).jpeg" alt="3i Africa Summit" onclick="openLightbox('3i-africa/WhatsApp Image 2026-04-12 at 10.22.24 PM (1).jpeg', '3i Africa Summit')" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('3iafrica', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role cert">Certificate of Participation</span><p>Success Africa Summit</p>
+          <img src="SUCCES AFRICA SUMMIT.jpeg" alt="Success Africa Summit" class="engage-cover" onclick="openLightbox('SUCCES AFRICA SUMMIT.jpeg', 'Success Africa Summit')" />
+        </div>
+        <div class="engage-card"><span class="engage-role volunteer">Volunteer</span><p>World CIO 200 Summit</p>
+          <img src="the world cio 200.jpeg" alt="World CIO 200 Summit" class="engage-cover" onclick="openLightbox('the world cio 200.jpeg', 'World CIO 200 Summit')" />
+        </div>
+        <div class="engage-card"><span class="engage-role volunteer">Volunteer</span><p>Lyf Arena Festival</p>
+          <img src="lyf-2024/1.jpeg" alt="Lyf Arena Festival 2024" class="engage-cover" onclick="openCover(this.src, this.alt, 'lyf2024')" />
+          <div class="engage-gallery" id="lyf2024">
+            <img src="lyf-2024/lyf aa.jpeg" alt="Lyf Arena" onclick="openLightbox('lyf-2024/lyf aa.jpeg', 'Lyf Arena Festival 2024')" />
+            <img src="lyf-2024/WhatsApp Image 2026-04-12 at 11.40.03 PM.jpeg" alt="Lyf Arena" onclick="openLightbox('lyf-2024/WhatsApp Image 2026-04-12 at 11.40.03 PM.jpeg', 'Lyf Arena Festival 2024')" />
+            <img src="lyf-2024/WhatsApp Image 2026-04-12 at 11.40.04 PM.jpeg" alt="Lyf Arena" onclick="openLightbox('lyf-2024/WhatsApp Image 2026-04-12 at 11.40.04 PM.jpeg', 'Lyf Arena Festival 2024')" />
+            <img src="lyf-2024/WhatsApp Image 2026-04-12 at 11.40.05 PM (1).jpeg" alt="Lyf Arena" onclick="openLightbox('lyf-2024/WhatsApp Image 2026-04-12 at 11.40.05 PM (1).jpeg', 'Lyf Arena Festival 2024')" />
+            <img src="lyf-2024/WhatsApp Image 2026-04-12 at 11.40.06 PM.jpeg" alt="Lyf Arena" onclick="openLightbox('lyf-2024/WhatsApp Image 2026-04-12 at 11.40.06 PM.jpeg', 'Lyf Arena Festival 2024')" />
+            <img src="lyf-2024/WhatsApp Image 2026-04-12 at 11.40.06 PM (1).jpeg" alt="Lyf Arena" onclick="openLightbox('lyf-2024/WhatsApp Image 2026-04-12 at 11.40.06 PM (1).jpeg', 'Lyf Arena Festival 2024')" />
+            <img src="lyf-2024/WhatsApp Image 2026-04-12 at 11.40.06 PM (2).jpeg" alt="Lyf Arena" onclick="openLightbox('lyf-2024/WhatsApp Image 2026-04-12 at 11.40.06 PM (2).jpeg', 'Lyf Arena Festival 2024')" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('lyf2024', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>National Communications Authority (NCA) Conference</p>
+          <img src="nca/WhatsApp Image 2026-04-12 at 11.49.02 PM.jpeg" alt="NCA Conference" class="engage-cover" onclick="openCover(this.src, this.alt, 'nca')" />
+          <div class="engage-gallery" id="nca">
+            <img src="nca/WhatsApp Image 2026-04-12 at 11.49.02 PM (1).jpeg" alt="NCA Conference" onclick="openLightbox('nca/WhatsApp Image 2026-04-12 at 11.49.02 PM (1).jpeg', 'NCA Conference')" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('nca', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>Young Professionals Business Network – Political Mentorship, Wesley Towers, Accra</p>
+          <img src="young-professionals/WhatsApp Image 2026-04-12 at 11.52.39 PM.jpeg" alt="Young Professionals Business Network" class="engage-cover" onclick="openCover(this.src, this.alt, 'youngpro')" />
+          <div class="engage-gallery" id="youngpro">
+            <img src="young-professionals/WhatsApp Image 2026-04-12 at 11.52.40 PM.jpeg" alt="Young Professionals" onclick="openLightbox('young-professionals/WhatsApp Image 2026-04-12 at 11.52.40 PM.jpeg', 'Young Professionals Business Network')" />
+            <img src="young-professionals/WhatsApp Image 2026-04-12 at 11.52.40 PM (1).jpeg" alt="Young Professionals" onclick="openLightbox('young-professionals/WhatsApp Image 2026-04-12 at 11.52.40 PM (1).jpeg', 'Young Professionals Business Network')" />
+            <img src="young-professionals/WhatsApp Image 2026-04-12 at 11.52.40 PM (2).jpeg" alt="Young Professionals" onclick="openLightbox('young-professionals/WhatsApp Image 2026-04-12 at 11.52.40 PM (2).jpeg', 'Young Professionals Business Network')" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('youngpro', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>Business Challenge</p>
+          <img src="business.jpeg" alt="Business Challenge" class="engage-cover" onclick="openLightbox('business.jpeg', 'Business Challenge')" />
+        </div>
+      </div>
+      <div class="engage-grid engage-grid-compact">
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>22nd GUPS Annual Delegates Congress – UEW Winneba</p></div>
+      </div>
+    </div>
+
+    <div class="engage-year fade-up">
+      <h3 class="engage-year-label">2025</h3>
+      <div class="engage-grid">
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>Study in the UK Expo – City Galleria</p>
+          <img src="study-uk/1.jpeg" alt="Study in the UK Expo" class="engage-cover" onclick="openCover(this.src, this.alt, 'studyuk')" />
+          <div class="engage-gallery" id="studyuk">
+            <img src="study-uk/WhatsApp Image 2026-04-13 at 12.00.20 AM.jpeg" alt="Study in the UK Expo" onclick="openGalleryImg(this)" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('studyuk', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>Trailblazers Unite: Shaping Tomorrow's Ghana Today – UPSA Auditorium</p>
+          <img src="trailblazers.jpeg" alt="Trailblazers Unite" class="engage-cover" onclick="openLightbox('trailblazers.jpeg', 'Trailblazers Unite')" />
+        </div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>Invasion 2025: Faith for Exploits – University of Ghana Sports Stadium</p>
+          <img src="invasion/WhatsApp Image 2026-04-13 at 12.13.14 AM.jpeg" alt="Invasion 2025" class="engage-cover" onclick="openCover(this.src, this.alt, 'invasion')" />
+          <div class="engage-gallery" id="invasion">
+            <img src="invasion/WhatsApp Image 2026-04-13 at 12.13.14 AM (1).jpeg" alt="Invasion 2025" onclick="openLightbox('invasion/WhatsApp Image 2026-04-13 at 12.13.14 AM (1).jpeg', 'Invasion 2025')" />
+            <img src="invasion/WhatsApp Image 2026-04-13 at 12.13.14 AM (2).jpeg" alt="Invasion 2025" onclick="openLightbox('invasion/WhatsApp Image 2026-04-13 at 12.13.14 AM (2).jpeg', 'Invasion 2025')" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('invasion', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role volunteer">Volunteer</span><p>Lung Cancer Expert Forum</p>
+          <img src="lung-cancer/1.jpeg" alt="Lung Cancer Expert Forum" class="engage-cover" style="object-position: top center;" onclick="openCover(this.src, this.alt, 'lungcancer')" />
+          <div class="engage-gallery" id="lungcancer">
+            <img src="lung-cancer/WhatsApp Image 2026-04-13 at 12.21.53 AM (1).jpeg" alt="Lung Cancer Forum" onclick="openLightbox('lung-cancer/WhatsApp Image 2026-04-13 at 12.21.53 AM (1).jpeg', 'Lung Cancer Expert Forum')" />
+            <img src="lung-cancer/WhatsApp Image 2026-04-13 at 12.21.54 AM.jpeg" alt="Lung Cancer Forum" onclick="openLightbox('lung-cancer/WhatsApp Image 2026-04-13 at 12.21.54 AM.jpeg', 'Lung Cancer Expert Forum')" />
+            <img src="lung-cancer/WhatsApp Image 2026-04-13 at 12.21.54 AM (1).jpeg" alt="Lung Cancer Forum" onclick="openLightbox('lung-cancer/WhatsApp Image 2026-04-13 at 12.21.54 AM (1).jpeg', 'Lung Cancer Expert Forum')" />
+            <img src="lung-cancer/WhatsApp Image 2026-04-13 at 12.21.54 AM (2).jpeg" alt="Lung Cancer Forum" onclick="openLightbox('lung-cancer/WhatsApp Image 2026-04-13 at 12.21.54 AM (2).jpeg', 'Lung Cancer Expert Forum')" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('lungcancer', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>Tech X Ghana Open Source Innovation Festival – GCTU</p>
+          <img src="tech x.jpeg" alt="Tech X Ghana" class="engage-cover" onclick="openLightbox('tech x.jpeg', 'Tech X Ghana Open Source Innovation Festival')" />
+        </div>
+        <div class="engage-card"><span class="engage-role volunteer">Volunteer</span><p>Lyf Arena Festival</p>
+          <img src="lyf-2025/WhatsApp Image 2026-04-13 at 12.34.19 AM (1).jpeg" alt="Lyf Arena Festival 2025" class="engage-cover" style="object-position: top center;" onclick="openCover(this.src, this.alt, 'lyf2025')" />
+          <div class="engage-gallery" id="lyf2025">
+            <img src="lyf-2025/WhatsApp Image 2026-04-13 at 12.34.17 AM (1).jpeg" alt="Lyf Arena 2025" onclick="openLightbox('lyf-2025/WhatsApp Image 2026-04-13 at 12.34.17 AM (1).jpeg', 'Lyf Arena Festival 2025')" />
+            <img src="lyf-2025/WhatsApp Image 2026-04-13 at 12.34.17 AM (2).jpeg" alt="Lyf Arena 2025" onclick="openLightbox('lyf-2025/WhatsApp Image 2026-04-13 at 12.34.17 AM (2).jpeg', 'Lyf Arena Festival 2025')" />
+            <img src="lyf-2025/WhatsApp Image 2026-04-13 at 12.34.19 AM.jpeg" alt="Lyf Arena 2025" onclick="openLightbox('lyf-2025/WhatsApp Image 2026-04-13 at 12.34.19 AM.jpeg', 'Lyf Arena Festival 2025')" />
+            <img src="lyf-2025/WhatsApp Image 2026-04-13 at 12.34.19 AM (1).jpeg" alt="Lyf Arena 2025" onclick="openLightbox('lyf-2025/WhatsApp Image 2026-04-13 at 12.34.19 AM (1).jpeg', 'Lyf Arena Festival 2025')" />
+            <img src="lyf-2025/WhatsApp Image 2026-04-13 at 12.34.19 AM (2).jpeg" alt="Lyf Arena 2025" onclick="openLightbox('lyf-2025/WhatsApp Image 2026-04-13 at 12.34.19 AM (2).jpeg', 'Lyf Arena Festival 2025')" />
+            <img src="lyf-2025/WhatsApp Image 2026-04-13 at 12.34.20 AM.jpeg" alt="Lyf Arena 2025" onclick="openGalleryImg(this)" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('lyf2025', this)">+ View More</button>
+        </div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>Arete Youth Camp – Kumasi</p>
+          <img src="arete/WhatsApp Image 2026-04-13 at 12.56.52 AM.jpeg" alt="Arete Youth Camp" class="engage-cover" style="object-position: top center;" onclick="openCover(this.src, this.alt, 'arete')" />
+          <div class="engage-gallery" id="arete">
+            <img src="arete/WhatsApp Image 2026-04-13 at 12.56.53 AM.jpeg" alt="Arete Youth Camp" onclick="openLightbox('arete/WhatsApp Image 2026-04-13 at 12.56.53 AM.jpeg', 'Arete Youth Camp')" />
+            <img src="arete/WhatsApp Image 2026-04-13 at 12.56.53 AM (1).jpeg" alt="Arete Youth Camp" onclick="openLightbox('arete/WhatsApp Image 2026-04-13 at 12.56.53 AM (1).jpeg', 'Arete Youth Camp')" />
+            <img src="arete/WhatsApp Image 2026-04-13 at 12.56.53 AM (2).jpeg" alt="Arete Youth Camp" onclick="openLightbox('arete/WhatsApp Image 2026-04-13 at 12.56.53 AM (2).jpeg', 'Arete Youth Camp')" />
+            <img src="arete/WhatsApp Image 2026-04-13 at 12.56.54 AM.jpeg" alt="Arete Youth Camp" onclick="openLightbox('arete/WhatsApp Image 2026-04-13 at 12.56.54 AM.jpeg', 'Arete Youth Camp')" />
+            <img src="arete/WhatsApp Image 2026-04-13 at 12.56.55 AM.jpeg" alt="Arete Youth Camp" onclick="openLightbox('arete/WhatsApp Image 2026-04-13 at 12.56.55 AM.jpeg', 'Arete Youth Camp')" />
+            <img src="arete/WhatsApp Image 2026-04-13 at 12.56.56 AM.jpeg" alt="Arete Youth Camp" onclick="openGalleryImg(this)" />
+          </div>
+          <button class="engage-toggle" onclick="toggleGallery('arete', this)">+ View More</button>
+        </div>
+      </div>
+      <div class="engage-grid engage-grid-compact">
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>National Youth Mentorship Summit and Awards – UG</p></div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>GCTU SRC National Youth Summit – Ghana Communication Technology University</p></div>
+        <div class="engage-card"><span class="engage-role volunteer">Volunteer</span><p>Great Gathering – Legon Interdenominational Church, University of Ghana</p></div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>Hikvision Spark Program</p></div>
+        <div class="engage-card"><span class="engage-role attendee">Attendee</span><p>Ghana Youth Entrepreneurs Consulting Summit</p></div>
+        <div class="engage-card"><span class="engage-role volunteer">Masquerade Volunteer</span><p>Ancestral Veneration Ceremony – Ada Nkyinkyin Museum</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section alt">
+    <p class="section-label fade-up">SERVICES</p>
+    <div class="section-header-row">
+      <h2 class="fade-up">My <span class="highlight">Services</span></h2>
+      <a href="https://wa.me/233257060001" target="_blank" class="view-all">Hire Me →</a>
+    </div>
+    <p class="gallery-sub fade-up">Need creative work done? Here's what I can do for you.</p>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-num">01</div>
+        <h3>Flyer Design</h3>
+        <p>Eye-catching flyers for events, promotions, and announcements — designed to grab attention.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">02</div>
+        <h3>Logo Design</h3>
+        <p>Clean, memorable logos that represent your brand identity with purpose and style.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">03</div>
+        <h3>Video Editing</h3>
+        <p>Polished video edits for content creators, events, promos, and social media.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">04</div>
+        <h3>Presentations</h3>
+        <p>Professional, visually compelling slide decks for pitches, school, and business use.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">05</div>
+        <h3>Photo Editing</h3>
+        <p>Retouching, color correction, and creative edits that make your photos stand out.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">06</div>
+        <h3>Wedding Invitation Cards</h3>
+        <p>Elegant, personalized wedding invitation designs that set the tone for your special day.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">07</div>
+        <h3>Birthday &amp; Event Flyers</h3>
+        <p>Fun, vibrant flyers for birthdays, parties, and events that get people excited to show up.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">08</div>
+        <h3>Business &amp; Complimentary Cards</h3>
+        <p>Sleek, professional business and complimentary card designs that leave a lasting impression.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS / GALLERY -->
+  <section id="projects" class="section">
+    <p class="section-label fade-up">PORTFOLIO</p>
+    <div class="section-header-row">
+      <h2 class="fade-up">Design <span class="highlight">Portfolio</span></h2>
+      <a href="https://wa.me/233257060001" target="_blank" class="view-all">Get a Design →</a>
+    </div>
+    <p class="gallery-sub fade-up">A collection of graphic design work — click any piece to view it in full.</p>
+
+    <!-- FEATURED PROJECT -->
+    <div class="featured-project fade-up">
+      <div class="featured-info">
+        <span class="section-label">// featured project</span>
+        <div class="featured-header">
+          <img src="hanta-foods/HANTA FOOD ICON.jpeg" alt="Hanta Foods GH Logo" class="featured-logo" />
+          <h3>Hanta Foods GH</h3>
+        </div>
+        <p>A fully functional business website built for Hanta Foods GH — a Ghanaian food brand. Developed collaboratively using Kiro AI, combining web design and development skills to deliver a clean, professional online presence.</p>
+        <div class="tags" style="margin: 1rem 0;">
+          <span class="tag tag-purple">Web Design</span>
+          <span class="tag tag-cyan">HTML/CSS</span>
+          <span class="tag tag-orange">Kiro AI</span>
+        </div>
+        <div class="featured-screenshots">
+          <img src="hanta-foods/HANTA FOOD ORANGE.jpeg" alt="Hanta Foods Screenshot" onclick="openLightbox('hanta-foods/HANTA FOOD ORANGE.jpeg', 'Hanta Foods GH')" />
+          <img src="hanta-foods/WhatsApp Image 2026-04-12 at 9.21.35 PM (2).jpeg" alt="Hanta Foods Screenshot" onclick="openLightbox('hanta-foods/WhatsApp Image 2026-04-12 at 9.21.35 PM (2).jpeg', 'Hanta Foods GH')" />
+          <img src="hanta-foods/WhatsApp Image 2026-04-12 at 9.21.36 PM.jpeg" alt="Hanta Foods Screenshot" onclick="openLightbox('hanta-foods/WhatsApp Image 2026-04-12 at 9.21.36 PM.jpeg', 'Hanta Foods GH')" />
+        </div>
+        <a href="https://hantafoodsgh.netlify.app" target="_blank" class="btn btn-primary" style="font-size:0.9rem; padding: 0.7rem 1.5rem; margin-top:1.2rem; display:inline-block;">🔗 View Live Site</a>
+      </div>
+    </div>
+
+    <!-- AI TOOLS PROJECT -->
+    <div class="featured-project fade-up">
+      <div class="featured-info">
+        <span class="section-label">// aice milestone</span>
+        <h3>AI Tools Comparison Database</h3>
+        <p>A structured research project completed during the ALX AICE Program. Compared leading AI tools — Claude, ChatGPT, Gemini, Meta AI, and Perplexity — across categories including cost, ethics score, ratings, and learning resources. Built using Notion as a collaborative knowledge base.</p>
+        <div class="tags" style="margin: 1rem 0;">
+          <span class="tag tag-purple">ALX AICE</span>
+          <span class="tag tag-cyan">AI Research</span>
+          <span class="tag tag-orange">Notion</span>
+        </div>
+        <a href="https://www.notion.so/AI_Tools_Comparison-33334311224380acb9aec7f077f21430" target="_blank" class="btn btn-outline" style="font-size:0.9rem; padding: 0.7rem 1.5rem; margin-top:1.2rem; display:inline-block;">🔗 View on Notion</a>
+      </div>
+    </div>
+
+    <!-- CLIMATE CHANGE CAMPAIGN PROJECT -->
+    <div class="featured-project fade-up">
+      <div class="featured-info">
+        <span class="section-label">// aice milestone</span>
+        <h3>AI-Powered Climate Change Marketing Campaign</h3>
+        <p>A multi-challenge milestone project using Large Language Models (LLMs) to craft an impactful marketing campaign focused on climate change initiatives. Completed 5 challenges including choosing a campaign direction, building a prompt framework, running a Battle of the LLMs (DeepSeek vs ChatGPT and others), generating podcast content, and producing a full AI-generated podcast using NotebookLM.</p>
+        <div class="tags" style="margin: 1rem 0;">
+          <span class="tag tag-purple">ALX AICE</span>
+          <span class="tag tag-cyan">LLMs</span>
+          <span class="tag tag-orange">NotebookLM</span>
+          <span class="tag tag-purple">Prompt Engineering</span>
+        </div>
+        <a href="https://notebooklm.google.com/notebook/43cf116e-7f33-42bb-b258-8f8eeb1dfa1a" target="_blank" class="btn btn-outline" style="font-size:0.9rem; padding: 0.7rem 1.5rem; margin-top:1.2rem; display:inline-block;">🎙️ Listen to Podcast</a>
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.40.56 PM.jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.40.56 PM.jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.40.57 PM.jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.40.57 PM.jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.40.57 PM (1).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.40.57 PM (1).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.40.57 PM (2).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.40.57 PM (2).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.40.57 PM (3).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.40.57 PM (3).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.05 PM.jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.05 PM.jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.06 PM.jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.06 PM.jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.06 PM (1).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.06 PM (1).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.06 PM (2).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.06 PM (2).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.06 PM (3).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.06 PM (3).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.07 PM.jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.07 PM.jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.07 PM (1).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.07 PM (1).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.07 PM (2).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.07 PM (2).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.07 PM (3).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.07 PM (3).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.08 PM.jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.08 PM.jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+      <div class="gallery-item fade-up" onclick="openLightbox('designs/WhatsApp Image 2026-04-12 at 7.41.08 PM (1).jpeg', 'Design Work')">
+        <img src="designs/WhatsApp Image 2026-04-12 at 7.41.08 PM (1).jpeg" alt="Design Work" loading="lazy"/>
+        <div class="gallery-overlay"><span>🔍 View</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox">
+    <button class="lb-close" onclick="closeLightbox()">✕</button>
+    <button id="lb-prev" class="lb-nav lb-prev" onclick="lightboxPrev()">&#8249;</button>
+    <img id="lb-img" src="" alt="" />
+    <button id="lb-next" class="lb-nav lb-next" onclick="lightboxNext()">&#8250;</button>
+    <div id="lb-counter" class="lb-counter"></div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt">
+    <div class="contact-inner">
+      <p class="section-label fade-up">LET'S TALK</p>
+      <h2 class="fade-up">Got a project? <span class="highlight">Let's build it.</span></h2>
+      <p class="fade-up">Whether it's a design gig, a collab, or just a conversation — I'm always open.</p>
+
+      <div class="contact-grid fade-up">
+        <a href="mailto:quarshiesamuele.k@gmail.com" class="contact-card">
+          <div class="contact-card-icon" style="background: linear-gradient(135deg, #EA4335, #FBBC05);">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="contact-card-info">
+            <span class="contact-card-label">Email</span>
+            <span class="contact-card-value">quarshiesamuele.k@gmail.com</span>
+          </div>
+        </a>
+        <a href="https://wa.me/233257060001" target="_blank" class="contact-card">
+          <div class="contact-card-icon" style="background: #25D366;">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <div class="contact-card-info">
+            <span class="contact-card-label">WhatsApp</span>
+            <span class="contact-card-value">+233 257 060 001</span>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/samuel-quarshie-9438a938a" target="_blank" class="contact-card">
+          <div class="contact-card-icon" style="background: #0A66C2;">
+            <i class="fab fa-linkedin-in"></i>
+          </div>
+          <div class="contact-card-info">
+            <span class="contact-card-label">LinkedIn</span>
+            <span class="contact-card-value">Samuel E. K. Quarshie</span>
+          </div>
+        </a>
+        <a href="https://www.instagram.com/samuelekquarshie" target="_blank" class="contact-card">
+          <div class="contact-card-icon" style="background: linear-gradient(135deg, #833AB4, #FD1D1D, #F77737);">
+            <i class="fab fa-instagram"></i>
+          </div>
+          <div class="contact-card-info">
+            <span class="contact-card-label">Instagram</span>
+            <span class="contact-card-value">@samuelekquarshie</span>
+          </div>
+        </a>
+        <a href="https://www.facebook.com/samuelekquarshie" target="_blank" class="contact-card">
+          <div class="contact-card-icon" style="background: #1877F2;">
+            <i class="fab fa-facebook-f"></i>
+          </div>
+          <div class="contact-card-info">
+            <span class="contact-card-label">Facebook</span>
+            <span class="contact-card-value">Samuel E. K. Quarshie</span>
+          </div>
+        </a>
+        <a href="https://www.tiktok.com/@samuelekquarshie" target="_blank" class="contact-card">
+          <div class="contact-card-icon" style="background: #010101;">
+            <i class="fab fa-tiktok"></i>
+          </div>
+          <div class="contact-card-info">
+            <span class="contact-card-label">TikTok</span>
+            <span class="contact-card-value">@samuelekquarshie</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Crafted with <span>♥</span> by Samuel Edem Kwesi Quarshie · 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
